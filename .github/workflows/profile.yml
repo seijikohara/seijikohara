@@ -33,7 +33,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Render profile cards and commit them outside pull requests
-        uses: seijikohara/profile-cards-action@2ed855add28ddf605913673c5852fe3d647aab80 # v1
+        uses: seijikohara/profile-cards-action@f8ed82a9e2cac81cd060adbf6e30a8b01bc7e3b2 # v1
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: seijikohara
